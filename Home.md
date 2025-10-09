@@ -1,3 +1,41 @@
-Welcome to the sentinel-client wiki!
+# Using SentinelHive Webpage
 
-This is where you document
+## Login Page
+
+    The login page requires the user to put in Username, Password, and IP Address. After putting in the required creditionals press the login button to sign in.
+
+## Analytics Page
+    
+### Upload Button
+
+    The upload button allows you to click upload and find the .json file that you would want to be uploaded. The file has to in the specific format of the test file. 
+
+### Logs
+
+    When a file has been uploaded, logs will be created that will show the first 100 logs. There will be a "Load More" button that will allow you to load the next 100.
+
+    If you click on one of the logs, a popup will pop up and display information about the log.
+
+### Load All Button & Sorting Dropdown & Filter Dropdown 
+
+    The Load All button will remove all filters and load the first 100.
+
+    The Sorting Dropdown will display four different options. Clicking one of the options will resort the logs in that order.
+        
+    The Filter Dropdown will display numerous filter options.
+
+    Example: Source IPs
+
+    If there are more than 20 Source IPs then a "Load More" button will appear allowing you to load the next 20. 
+
+    This logic applies to all the filters.
+
+### SQL Search Bar 
+
+    The SQL Search Bar allows you to type in a sql command that allows you to search for specific logs.
+
+    Example: src_ip='192.168.1.1' AND user='admin'
+
+### Escape Button and Click outside Log Detail Popup##
+
+    The Escape Button will close the log detail popup and clicking outside the log detail popup will close it. 
