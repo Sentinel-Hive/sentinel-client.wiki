@@ -2,6 +2,7 @@
 
 ## Login Page
 
+
 The login page requires the user to put in Username, Password, and IP Address. After putting in the required creditionals press the login button to sign in.
 
 ## Analytics Page
