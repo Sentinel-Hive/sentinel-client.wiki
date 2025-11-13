@@ -6,6 +6,12 @@
 The login page requires the user to put in Username, Password, and IP Address. After putting in the required creditionals press the login button to sign in.
 
 ## Analytics Page
+The analytics page allows the user to view all logs loaded in from the data sets page. The logs can be filtered, and shown in multiple different graphs.
+
+### Graphs
+The graphs page allows for a Geomap of ips pulled from the logs, a HTTP frequency graph, and a Relationship graph. 
+
+The relationship graph allows the user to view connections between logs based on several criteria.
 
 ### Upload Button
 
@@ -56,3 +62,9 @@ Currently, you can perform the following actions to users:
 - Change Username
 - Reset User Password
 - Delete/Remove Users
+
+### Dataset Management
+Currently, you can perform the following actions to datasets:
+- Upload Datasets (in bulk and individual)
+- Rename Datasets
+- Delete/Remove Datasets
